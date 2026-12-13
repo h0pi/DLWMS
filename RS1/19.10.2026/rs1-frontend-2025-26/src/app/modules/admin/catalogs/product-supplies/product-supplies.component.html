@@ -1,0 +1,97 @@
+<!--
+  KOSTUR. Layout je dat. Kontrole filtera, paginator i akcije nisu povezane.
+  Tabela prikazuje DEMO redove iz komponente.
+-->
+<section class="exam-page">
+  <header>
+    <div>
+      <h1>Nabavke proizvoda</h1>
+      <p>Narudžbe robe od dobavljača po proizvodu</p>
+    </div>
+    <button mat-flat-button color="primary" (click)="onCreate()">
+      <mat-icon>add</mat-icon>Nova nabavka
+    </button>
+  </header>
+
+  <div class="filters">
+    <!-- TODO (student): povezati filter proizvoda i checkbox sa zahtjevom prema API-ju. -->
+    <mat-form-field appearance="outline">
+      <mat-label>Proizvod</mat-label>
+      <mat-select [(ngModel)]="request.productId" (selectionChange)="filtersChanged()">
+        <mat-option [value]="undefined">Svi proizvodi</mat-option>
+        @for (product of products; track product.id) {
+          <mat-option [value]="product.id">{{ product.name }}</mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+    <mat-checkbox [(ngModel)]="request.onlyLate" (change)="filtersChanged()">Samo kasne</mat-checkbox>
+<!--    <mat-checkbox>Samo kasne</mat-checkbox>-->
+  </div>
+
+  <div class="table-wrap">
+    <div class="loading" *ngIf="isLoading">Učitavanje...</div>
+    <table mat-table [dataSource]="items">
+      <ng-container matColumnDef="code">
+        <th mat-header-cell *matHeaderCellDef>Oznaka</th>
+        <td mat-cell *matCellDef="let row"><strong>{{ row.code }}</strong></td>
+      </ng-container>
+      <ng-container matColumnDef="product">
+        <th mat-header-cell *matHeaderCellDef>Proizvod</th>
+        <td mat-cell *matCellDef="let row">{{ row.productName }}</td>
+      </ng-container>
+      <ng-container matColumnDef="unitCost">
+        <th mat-header-cell *matHeaderCellDef>Nabavna cijena</th>
+        <td mat-cell *matCellDef="let row">{{ row.unitCost | number: '1.2-2' }} KM</td>
+      </ng-container>
+      <ng-container matColumnDef="quantity">
+        <th mat-header-cell *matHeaderCellDef>Količina</th>
+        <td mat-cell *matCellDef="let row">{{ row.quantity }}</td>
+      </ng-container>
+      <ng-container matColumnDef="value">
+        <th mat-header-cell *matHeaderCellDef>Vrijednost</th>
+        <td mat-cell *matCellDef="let row">
+          <strong>{{ row.supplyValue | number: '1.2-2' }} KM</strong>
+        </td>
+      </ng-container>
+      <ng-container matColumnDef="expectedAt">
+        <th mat-header-cell *matHeaderCellDef>Očekivano</th>
+        <td mat-cell *matCellDef="let row">{{ row.excpectedAtUtc | date: 'dd.MM.yyyy' : 'UTC' }}</td>
+      </ng-container>
+      <ng-container matColumnDef="state">
+        <th mat-header-cell *matHeaderCellDef>Status</th>
+        <td mat-cell *matCellDef="let row">
+          <span
+            class="status"
+            [class.pending]="row.state === stateType.NaCekanju"
+            [class.late]="row.state === stateType.Kasni"
+            [class.received]="row.state === stateType.Primljena"
+            >{{ stateLabel(row.state) }}</span
+          >
+        </td>
+      </ng-container>
+      <!-- TODO (student): dugme Obriši onemogućiti za primljene nabavke. -->
+      <ng-container matColumnDef="actions">
+        <th mat-header-cell *matHeaderCellDef>Akcije</th>
+        <td mat-cell *matCellDef="let row">
+          <button mat-icon-button title="Uredi" (click)="onEdit(row)">
+            <mat-icon>edit</mat-icon>
+          </button>
+          <button mat-icon-button title="Obriši" [disabled]="row.isReceived" (click)="onDelete(row)">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </td>
+      </ng-container>
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+      <tr class="mat-row" *matNoDataRow>
+        <td class="mat-cell empty" [attr.colspan]="displayedColumns.length">
+          Nema nabavki za odabrane filtere.
+        </td>
+      </tr>
+    </table>
+    <!-- TODO (student): povezati paginator sa BE pagingom (length, pageIndex, pageSize, (page)). -->
+<!--    <mat-paginator [pageSizeOptions]="[5, 10]"></mat-paginator>-->
+    <app-fit-paginator-bar [vm]="this" />
+
+  </div>
+</section>

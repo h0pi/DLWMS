@@ -1,0 +1,508 @@
+[][2026-12-09 17:42:12 FTL] Market API terminated unexpectedly.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at Market.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Infrastructure\DatabaseInitializer.cs:line 27
+   at Market.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Program.cs:line 91
+[][2026-12-09 17:42:41 FTL] Market API terminated unexpectedly.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure' to the 'UseSqlServer' call.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.)
+ ---> System.ComponentModel.Win32Exception (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10060,State:0,Class:20
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at Market.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Infrastructure\DatabaseInitializer.cs:line 27
+   at Market.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Program.cs:line 91
+[][2026-12-09 17:43:20 INF] Market API started successfully.
+[][2026-12-09 17:43:20 INF] Now listening on: http://localhost:7001
+[][2026-12-09 17:43:20 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-09 17:43:20 INF] Hosting environment: Development
+[][2026-12-09 17:43:20 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API
+[][2026-12-09 17:43:27 WRN] Failed to determine the https port for redirect.
+[][2026-12-09 17:43:27 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 10 ms
+
+[][2026-12-09 17:43:28 WRN] [SLOW REQUEST] /Products took 425 ms
+[][2026-12-09 17:43:28 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 425 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-09 17:43:29 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:29 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 401
+  Duration: 14 ms
+
+[][2026-12-09 17:43:29 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:29 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 276 ms
+  Request Body: {"refreshToken":"fcCD1BJURMdNLgcjpB-5ikuWbnbF4lKomG_YAfCECYvcSxyrIJWnUncw1P6GZQ1pH6dmM47zRH5Wq_7aDjR7Xw","fingerprint":null}
+
+[][2026-12-09 17:43:29 ERR] An unhandled exception has occurred while executing the request.
+Market.Application.Common.Exceptions.MarketConflictException: Refresh token je nevažeći ili je istekao.
+   at Market.Application.Modules.Auth.Commands.Refresh.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Application\Modules\Auth\Commands\Refresh\RefreshTokenCommandHandler.cs:line 25
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Refresh(RefreshTokenCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Controllers\AuthController.cs:line 20
+   at lambda_method604(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-09 17:43:30 ERR] Unhandled exception. Path: /api/Auth/refresh, Method: POST, TraceId: 00-2668037d802d029560255f49008b31c1-60b0d080e2e43adf-00, User: anonymous
+Market.Application.Common.Exceptions.MarketConflictException: Refresh token je nevažeći ili je istekao.
+   at Market.Application.Modules.Auth.Commands.Refresh.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Application\Modules\Auth\Commands\Refresh\RefreshTokenCommandHandler.cs:line 25
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Refresh(RefreshTokenCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Controllers\AuthController.cs:line 20
+   at lambda_method604(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-09 17:43:32 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:32 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 128 ms
+  Request Body: {"email":"admin@market.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTY4MzQ2MTIsImp0aSI6IjBjM2JhYjZhZThkMTRlZDJhYzdkNWIzNzJkNGI3NWE0IiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk2ODM0NjEyLCJleHAiOjE3OTY4MzU1MTIsImlzcyI6Ik1hcmtldC5BcGkifQ.q5eCagBJx4BBw5nZ5bge4-gC2zVIOPEyu4Gn4eaU8WA","refreshToken":"Iw20pCSW8TIcbKlqwxsJufZHmTD9NRyh_fPLSlmtY0_HG64j_nsfVQMpWUc4hmUrQiPXRqDGnBdq1RhTg9seYA","expiresAtUtc":"2026-12-23T16:43:32.292285Z","accessExpiresAtUtc":"2026-12-09T16:58:32.292285Z","refreshExpiresAtUtc":"2026-12-23T16:43:32.292285Z"}
+
+[][2026-12-09 17:43:32 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 28 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-09 17:43:42 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:42 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 20 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":2}
+
+[][2026-12-09 17:43:47 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:47 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: {"items":[{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":5,"currentPage":2,"includedTotal":true,"totalItems":8,"totalPages":2}
+
+[][2026-12-09 17:43:48 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:48 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":2}
+
+[][2026-12-09 17:43:50 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:43:50 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-09 17:44:02 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:44:02 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 404
+  Duration: 1 ms
+
+[][2026-12-09 17:44:05 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 17:44:05 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 404
+  Duration: 0 ms
+
+[][2026-12-09 17:44:05 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 404
+  Duration: 0 ms
+
+[][2026-12-09 17:45:35 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 401
+  Duration: 0 ms
+
+[][2026-12-09 18:06:35 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:06:35 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 401
+  Duration: 1 ms
+
+[][2026-12-09 18:06:35 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:06:36 WRN] [SLOW REQUEST] /api/Auth/refresh took 1313 ms
+[][2026-12-09 18:06:36 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 1313 ms
+  Request Body: {"refreshToken":"Iw20pCSW8TIcbKlqwxsJufZHmTD9NRyh_fPLSlmtY0_HG64j_nsfVQMpWUc4hmUrQiPXRqDGnBdq1RhTg9seYA","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTY4MzU5OTYsImp0aSI6IjQzZDY4ZWY2MWVjNTRlZTk4Mzk4Yjk3YWU1YmQxY2FlIiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk2ODM1OTk2LCJleHAiOjE3OTY4MzY4OTYsImlzcyI6Ik1hcmtldC5BcGkifQ.4iFKUdMOZDpQF-dVVrIOQi974N67D4XqlSWBClvtC50","refreshToken":"gmqXxYFODtpontIBkP2f724g1U3V3t1A8TO3u4EnfqM1BWziV1f9Wuw2jezEjzc3TI9ohZzyYfUVwMfHSYhhUw","accessTokenExpiresAtUtc":"2026-12-09T17:21:36.8157422Z","refreshTokenExpiresAtUtc":"2026-12-23T17:06:36.8157422Z"}
+
+[][2026-12-09 18:06:36 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 404
+  Duration: 0 ms
+
+[][2026-12-09 18:06:38 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:06:38 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 70 ms
+  Request Body: {"email":"admin@market.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTY4MzU5OTgsImp0aSI6IjJlNGM0NjFiMWU3YzRiYjk5Y2JmNWNmNThhYWQwOWIwIiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk2ODM1OTk4LCJleHAiOjE3OTY4MzY4OTgsImlzcyI6Ik1hcmtldC5BcGkifQ.hnEWWvtIvUaj-gYMfyi2TUOZq3SHnj2BvP72w3Fri5w","refreshToken":"kRguv3OLsg15WHFkJHfMY5vKe0_bHbT1xxiY6wP0dWUg4DZjZOOF7YjAYfWPhtJ8-yjCNJI4n-tucaTzQoEEsw","expiresAtUtc":"2026-12-23T17:06:38.9065662Z","accessExpiresAtUtc":"2026-12-09T17:21:38.9065662Z","refreshExpiresAtUtc":"2026-12-23T17:06:38.9065662Z"}
+
+[][2026-12-09 18:06:38 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:06:38 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 20 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-09 18:06:40 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 404
+  Duration: 0 ms
+
+[][2026-12-09 18:09:01 INF] Market API started successfully.
+[][2026-12-09 18:09:01 INF] Now listening on: http://localhost:7001
+[][2026-12-09 18:09:01 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-09 18:09:01 INF] Hosting environment: Development
+[][2026-12-09 18:09:01 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API
+[][2026-12-09 18:09:08 WRN] Failed to determine the https port for redirect.
+[][2026-12-09 18:09:08 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 27 ms
+
+[][2026-12-09 18:09:09 WRN] [SLOW REQUEST] /ProductReservations took 933 ms
+[][2026-12-09 18:09:09 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 933 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":2,"code":"REZ-0002","productName":"Tastatura","productPrice":20.00,"quantity":2,"reservationValue":40.00,"reservedUntilUtc":"2026-12-02T00:00:00","isCancelled":false,"state":2},{"id":3,"code":"REZ-0003","productName":"Tastatura","productPrice":20.00,"quantity":8,"reservationValue":160.00,"reservedUntilUtc":"2027-01-08T00:00:00","isCancelled":true,"state":3},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":5,"code":"REZ-0005","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-08T00:00:00","isCancelled":false,"state":2},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":7,"code":"REZ-0007","productName":"Monitor","productPrice":150.00,"quantity":4,"reservationValue":600.00,"reservedUntilUtc":"2026-11-19T00:00:00","isCancelled":true,"state":3},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":1}
+
+[][2026-12-09 18:10:29 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:10:30 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 78 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":3}
+
+[][2026-12-09 18:10:34 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:10:35 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 44 ms
+  Response Body: {"items":[{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":4,"totalPages":1}
+
+[][2026-12-09 18:10:38 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:10:38 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":3}
+
+[][2026-12-09 18:11:00 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:11:00 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 22 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":2,"code":"REZ-0002","productName":"Tastatura","productPrice":20.00,"quantity":2,"reservationValue":40.00,"reservedUntilUtc":"2026-12-02T00:00:00","isCancelled":false,"state":2},{"id":3,"code":"REZ-0003","productName":"Tastatura","productPrice":20.00,"quantity":8,"reservationValue":160.00,"reservedUntilUtc":"2027-01-08T00:00:00","isCancelled":true,"state":3},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":5,"code":"REZ-0005","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-08T00:00:00","isCancelled":false,"state":2},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":7,"code":"REZ-0007","productName":"Monitor","productPrice":150.00,"quantity":4,"reservationValue":600.00,"reservedUntilUtc":"2026-11-19T00:00:00","isCancelled":true,"state":3},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":1}
+
+[][2026-12-09 18:16:47 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:16:47 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:16:47 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 164 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":2,"code":"REZ-0002","productName":"Tastatura","productPrice":20.00,"quantity":2,"reservationValue":40.00,"reservedUntilUtc":"2026-12-02T00:00:00","isCancelled":false,"state":2},{"id":3,"code":"REZ-0003","productName":"Tastatura","productPrice":20.00,"quantity":8,"reservationValue":160.00,"reservedUntilUtc":"2027-01-08T00:00:00","isCancelled":true,"state":3},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":5,"code":"REZ-0005","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-08T00:00:00","isCancelled":false,"state":2},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":7,"code":"REZ-0007","productName":"Monitor","productPrice":150.00,"quantity":4,"reservationValue":600.00,"reservedUntilUtc":"2026-11-19T00:00:00","isCancelled":true,"state":3},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":1}
+
+[][2026-12-09 18:16:47 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 134 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-09 18:18:13 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:18:13 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 18:18:13 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 46 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-09 18:18:13 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 47 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":2,"code":"REZ-0002","productName":"Tastatura","productPrice":20.00,"quantity":2,"reservationValue":40.00,"reservedUntilUtc":"2026-12-02T00:00:00","isCancelled":false,"state":2},{"id":3,"code":"REZ-0003","productName":"Tastatura","productPrice":20.00,"quantity":8,"reservationValue":160.00,"reservedUntilUtc":"2027-01-08T00:00:00","isCancelled":true,"state":3},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":5,"code":"REZ-0005","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-08T00:00:00","isCancelled":false,"state":2},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":7,"code":"REZ-0007","productName":"Monitor","productPrice":150.00,"quantity":4,"reservationValue":600.00,"reservedUntilUtc":"2026-11-19T00:00:00","isCancelled":true,"state":3},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":1}
+
+[][2026-12-09 20:00:42 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 20:00:42 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 1 ms
+
+[][2026-12-09 20:00:42 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 401
+  Duration: 92 ms
+
+[][2026-12-09 20:00:42 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-09 20:00:44 WRN] [SLOW REQUEST] /ProductReservations took 1809 ms
+[][2026-12-09 20:00:44 INF] HTTP Request/Response Log:
+  Path: /ProductReservations
+  Method: GET
+  Status: 200
+  Duration: 1809 ms
+  Response Body: {"items":[{"id":12,"code":"REZ-0012","productName":"USB kabl","productPrice":5.00,"quantity":50,"reservationValue":250.00,"reservedUntilUtc":"2026-11-09T00:00:00","isCancelled":false,"state":2},{"id":11,"code":"REZ-0011","productName":"Web kamera","productPrice":40.00,"quantity":2,"reservationValue":80.00,"reservedUntilUtc":"2026-12-30T00:00:00","isCancelled":true,"state":3},{"id":10,"code":"REZ-0010","productName":"Slusalice","productPrice":50.00,"quantity":6,"reservationValue":300.00,"reservedUntilUtc":"2026-12-04T00:00:00","isCancelled":false,"state":2},{"id":9,"code":"REZ-0009","productName":"USB memorija","productPrice":12.50,"quantity":10,"reservationValue":125.00,"reservedUntilUtc":"2026-12-06T00:00:00","isCancelled":false,"state":2},{"id":1,"code":"REZ-0001","productName":"Tastatura","productPrice":20.00,"quantity":5,"reservationValue":100.00,"reservedUntilUtc":"2026-12-19T00:00:00","isCancelled":false,"state":1},{"id":2,"code":"REZ-0002","productName":"Tastatura","productPrice":20.00,"quantity":2,"reservationValue":40.00,"reservedUntilUtc":"2026-12-02T00:00:00","isCancelled":false,"state":2},{"id":3,"code":"REZ-0003","productName":"Tastatura","productPrice":20.00,"quantity":8,"reservationValue":160.00,"reservedUntilUtc":"2027-01-08T00:00:00","isCancelled":true,"state":3},{"id":4,"code":"REZ-0004","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-09T00:00:00","isCancelled":false,"state":1},{"id":5,"code":"REZ-0005","productName":"Mis","productPrice":10.00,"quantity":3,"reservationValue":30.00,"reservedUntilUtc":"2026-12-08T00:00:00","isCancelled":false,"state":2},{"id":6,"code":"REZ-0006","productName":"Monitor","productPrice":150.00,"quantity":1,"reservationValue":150.00,"reservedUntilUtc":"2027-01-23T00:00:00","isCancelled":false,"state":1},{"id":7,"code":"REZ-0007","productName":"Monitor","productPrice":150.00,"quantity":4,"reservationValue":600.00,"reservedUntilUtc":"2026-11-19T00:00:00","isCancelled":true,"state":3},{"id":8,"code":"REZ-0008","productName":"USB memorija","productPrice":12.50,"quantity":5,"reservationValue":62.50,"reservedUntilUtc":"2026-12-23T00:00:00","isCancelled":false,"state":1}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":12,"totalPages":1}
+
+[][2026-12-09 20:00:44 WRN] [SLOW REQUEST] /api/Auth/refresh took 2154 ms
+[][2026-12-09 20:00:44 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 2154 ms
+  Request Body: {"refreshToken":"kRguv3OLsg15WHFkJHfMY5vKe0_bHbT1xxiY6wP0dWUg4DZjZOOF7YjAYfWPhtJ8-yjCNJI4n-tucaTzQoEEsw","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTY4NDI4NDQsImp0aSI6IjYyNTE3Nzk4ZjZkYzRhYTI5M2FmMjA2MmExYjdmNWJjIiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk2ODQyODQ0LCJleHAiOjE3OTY4NDM3NDQsImlzcyI6Ik1hcmtldC5BcGkifQ.cCE6Jb8k9JERHNSyJm9FRTbcxBjV9wLWoB3VzVY0_QA","refreshToken":"hWRIiK1zdV_Xnf_U3DNjuBTg2JL0VQfCebPWg56p4vcRYAuGQ_h6IBHqk00S3nXFKbX7qhofjFL28kyT-1z5FA","accessTokenExpiresAtUtc":"2026-12-09T19:15:44.2918029Z","refreshTokenExpiresAtUtc":"2026-12-23T19:00:44.2918029Z"}
+
+[][2026-12-09 20:00:44 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 36 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+

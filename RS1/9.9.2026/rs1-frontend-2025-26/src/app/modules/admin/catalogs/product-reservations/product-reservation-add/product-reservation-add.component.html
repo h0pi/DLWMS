@@ -1,0 +1,12 @@
+<!-- KOSTUR. Layout je dat; poruke o greskama i onemogucen Sacuvaj pise student. -->
+<section class="form-page">
+  <header><button mat-icon-button title="Nazad" (click)="cancel()"><mat-icon>arrow_back</mat-icon></button><div><h1>Nova rezervacija</h1><p>Rezervišite količinu odabranog proizvoda</p></div></header>
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <mat-form-field appearance="outline"><mat-label>Oznaka</mat-label><input matInput formControlName="code" placeholder="REZ-0001"><mat-hint>5-20 znakova, prefiks REZ-</mat-hint><mat-error>{{getErrorMessage('code')}}</mat-error></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Proizvod</mat-label><mat-select formControlName="productId">@for(product of products; track product.id){<mat-option [value]="product.id">{{product.name}} - {{product.price | number:'1.2-2'}} KM (zaliha {{product.stockQuantity}})</mat-option>}</mat-select><mat-error  >{{getErrorMessage('productId')}}</mat-error> </mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Količina</mat-label><input matInput type="number" step="1" formControlName="quantity"><mat-error  >{{getErrorMessage('quantity')}}</mat-error></mat-form-field>
+    <mat-form-field appearance="outline"><mat-label>Važi do</mat-label><input matInput type="date" formControlName="reservedUntilUtc"><mat-error  >{{getErrorMessage('reservedUntilUtc')}}</mat-error></mat-form-field>
+    <div class="info"><mat-icon>info</mat-icon>Zbir aktivnih rezervacija ne smije preći zalihu proizvoda.</div>
+    <div class="actions"><button mat-button type="button" (click)="cancel()">Odustani</button><button mat-flat-button color="primary" type="submit"><mat-icon>save</mat-icon>Sačuvaj</button></div>
+  </form>
+</section>

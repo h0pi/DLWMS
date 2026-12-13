@@ -1,0 +1,1114 @@
+[][2026-12-08 14:33:01 INF] Market API started successfully.
+[][2026-12-08 14:33:01 INF] Now listening on: http://localhost:7001
+[][2026-12-08 14:33:01 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-08 14:33:01 INF] Hosting environment: Development
+[][2026-12-08 14:33:01 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API
+[][2026-12-08 17:28:15 INF] Market API started successfully.
+[][2026-12-08 17:28:15 INF] Now listening on: http://localhost:7001
+[][2026-12-08 17:28:15 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-08 17:28:15 INF] Hosting environment: Development
+[][2026-12-08 17:28:15 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API
+[][2026-12-08 17:31:56 WRN] Failed to determine the https port for redirect.
+[][2026-12-08 17:31:56 INF] HTTP Request/Response Log:
+  Path: /catalog/home
+  Method: OPTIONS
+  Status: 204
+  Duration: 12 ms
+
+[][2026-12-08 17:31:57 WRN] [SLOW REQUEST] /catalog/home took 536 ms
+[][2026-12-08 17:31:57 INF] HTTP Request/Response Log:
+  Path: /catalog/home
+  Method: GET
+  Status: 200
+  Duration: 536 ms
+  Response Body: {"categories":[{"id":4,"name":"Komponente"},{"id":2,"name":"Mobilni uređaji"},{"id":3,"name":"Periferija"},{"id":1,"name":"Računari"}],"newestProducts":[{"id":1,"name":"Tastatura","description":null,"price":20.00,"categoryId":1,"categoryName":"Računari"},{"id":2,"name":"Mis","description":null,"price":10.00,"categoryId":1,"categoryName":"Računari"},{"id":3,"name":"Monitor","description":null,"price":150.00,"categoryId":1,"categoryName":"Računari"},{"id":4,"name":"USB memorija","description":null,"price":12.50,"categoryId":1,"categoryName":"Računari"},{"id":5,"name":"Slusalice","description":null,"price":50.00,"categoryId":1,"categoryName":"Računari"},{"id":6,"name":"Web kamera","description":null,"price":40.00,"categoryId":1,"categoryName":"Računari"},{"id":7,"name":"USB kabl","description":null,"price":5.00,"categoryId":1,"categoryName":"Računari"},{"id":8,"name":"Adapter","description":null,"price":8.00,"categoryId":1,"categoryName":"Računari"}],"promotions":[{"id":1,"title":"Zimska rasprodaja - Do 50% popusta!","imageUrl":"https://images.unsplash.com/photo-1491002052546-bf38f186af56?w=800&h=300&fit=crop","targetUrl":"/products?category=zimska-oprema","sortOrder":1},{"id":2,"title":"Novi proizvodi - Pogledajte kolekciju","imageUrl":"https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=300&fit=crop","targetUrl":"/products?sort=newest","sortOrder":2},{"id":3,"title":"Besplatna dostava za narudžbe preko 50 BAM","imageUrl":"https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&h=300&fit=crop","targetUrl":null,"sortOrder":3},{"id":4,"title":"Akcija - Brendirana oprema -30%","imageUrl":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=300&fit=crop","targetUrl":"/products?brand=premium","sortOrder":4},{"id":5,"title":"Loyalty program - Sakupljajte bodove","imageUrl":"https://images.unsplash.com/photo-1556742393-d75f468bfcb0?w=800&h=300&fit=crop","targetUrl":"/loyalty","sortOrder":5}],"stats":{"totalCategories":4,"totalProducts":8}}
+
+[][2026-12-08 17:32:00 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:00 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 123 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 401
+  Duration: 21 ms
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 77 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":3}
+
+[][2026-12-08 17:32:03 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 253 ms
+  Request Body: {"refreshToken":"RkMG6445BJHBH0fHqmNxZMHxyqk32td1_4ad7oexMvjpWE3XvIAfNqnNOvwIMzWmKCnzhr9x9ceb22zRswgTug","fingerprint":null}
+
+[][2026-12-08 17:32:03 ERR] An unhandled exception has occurred while executing the request.
+Market.Application.Common.Exceptions.MarketConflictException: Refresh token je nevažeći ili je istekao.
+   at Market.Application.Modules.Auth.Commands.Refresh.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Modules\Auth\Commands\Refresh\RefreshTokenCommandHandler.cs:line 25
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Refresh(RefreshTokenCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\AuthController.cs:line 20
+   at lambda_method58(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:32:03 ERR] Unhandled exception. Path: /api/Auth/refresh, Method: POST, TraceId: 00-7d3af5fda53bb095e5b2b03fd63776fe-a70f6ea602adb7ca-00, User: anonymous
+Market.Application.Common.Exceptions.MarketConflictException: Refresh token je nevažeći ili je istekao.
+   at Market.Application.Modules.Auth.Commands.Refresh.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Modules\Auth\Commands\Refresh\RefreshTokenCommandHandler.cs:line 25
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Refresh(RefreshTokenCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\AuthController.cs:line 20
+   at lambda_method58(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:32:06 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:06 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 324 ms
+  Request Body: {"email":"admin@market.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTY3NDc1MjYsImp0aSI6IjRhZDViYWQ3ZWI3YTQzOWM4YjEyZTY3MGY0Y2M4MDlhIiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk2NzQ3NTI2LCJleHAiOjE3OTY3NDg0MjYsImlzcyI6Ik1hcmtldC5BcGkifQ.tysKxVKguV4zvCX_qk3d3Mgsl_ih3NPDUZbzqiYwKBw","refreshToken":"fcCD1BJURMdNLgcjpB-5ikuWbnbF4lKomG_YAfCECYvcSxyrIJWnUncw1P6GZQ1pH6dmM47zRH5Wq_7aDjR7Xw","expiresAtUtc":"2026-12-22T16:32:06.5237844Z","accessExpiresAtUtc":"2026-12-08T16:47:06.5237844Z","refreshExpiresAtUtc":"2026-12-22T16:32:06.5237844Z"}
+
+[][2026-12-08 17:32:06 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:06 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 29 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-08 17:32:08 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:08 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:08 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":3}
+
+[][2026-12-08 17:32:08 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 42 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:32:11 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:11 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:32:14 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:14 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 21 ms
+  Response Body: {"items":[{"id":10,"code":"NAB-0010","productId":4,"productName":"USB memorija","unitCost":7.90,"quantity":50,"supplyValue":395.00,"excpectedAtUtc":"2026-11-24T00:00:00","isReceived":true,"state":3},{"id":8,"code":"NAB-0008","productId":3,"productName":"Monitor","unitCost":105.00,"quantity":6,"supplyValue":630.00,"excpectedAtUtc":"2026-11-14T00:00:00","isReceived":true,"state":3},{"id":4,"code":"NAB-0004","productId":1,"productName":"Tastatura","unitCost":13.00,"quantity":20,"supplyValue":260.00,"excpectedAtUtc":"2026-11-04T00:00:00","isReceived":true,"state":3}],"pageSize":10,"currentPage":2,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:32:16 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:16 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:32:19 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:32:19 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: {"items":[{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2},{"id":10,"code":"NAB-0010","productId":4,"productName":"USB memorija","unitCost":7.90,"quantity":50,"supplyValue":395.00,"excpectedAtUtc":"2026-11-24T00:00:00","isReceived":true,"state":3},{"id":8,"code":"NAB-0008","productId":3,"productName":"Monitor","unitCost":105.00,"quantity":6,"supplyValue":630.00,"excpectedAtUtc":"2026-11-14T00:00:00","isReceived":true,"state":3},{"id":4,"code":"NAB-0004","productId":1,"productName":"Tastatura","unitCost":13.00,"quantity":20,"supplyValue":260.00,"excpectedAtUtc":"2026-11-04T00:00:00","isReceived":true,"state":3}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":10,"totalPages":1}
+
+[][2026-12-08 17:33:19 INF] Market API started successfully.
+[][2026-12-08 17:33:19 INF] Now listening on: http://localhost:7001
+[][2026-12-08 17:33:19 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-08 17:33:19 INF] Hosting environment: Development
+[][2026-12-08 17:33:19 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API
+[][2026-12-08 17:33:25 WRN] Failed to determine the https port for redirect.
+[][2026-12-08 17:33:25 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 8 ms
+
+[][2026-12-08 17:33:25 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 311 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:33:26 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:33:26 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 83 ms
+  Response Body: {"items":[{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":6,"totalPages":1}
+
+[][2026-12-08 17:33:28 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 21 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:33:30 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:33:30 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 23 ms
+  Response Body: {"items":[],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":0,"totalPages":0}
+
+[][2026-12-08 17:33:31 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:33:31 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 17 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:33:32 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:33:32 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: {"items":[{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":2,"totalPages":1}
+
+[][2026-12-08 17:33:47 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:33:47 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 15 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":11,"code":"NAB-0011","productId":4,"productName":"USB memorija","unitCost":8.10,"quantity":30,"supplyValue":243.00,"excpectedAtUtc":"2026-12-01T00:00:00","isReceived":true,"state":3},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2},{"id":12,"code":"NAB-0012","productId":7,"productName":"USB kabl","unitCost":2.50,"quantity":100,"supplyValue":250.00,"excpectedAtUtc":"2026-11-27T00:00:00","isReceived":false,"state":2}],"pageSize":10,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":2}
+
+[][2026-12-08 17:35:08 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 1 ms
+
+[][2026-12-08 17:35:08 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:35:08 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":3}
+
+[][2026-12-08 17:35:08 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 47 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:35:11 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:35:11 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 16 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:35:11 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: GET
+  Status: 200
+  Duration: 41 ms
+  Response Body: {"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false}
+
+[][2026-12-08 17:35:21 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:35:21 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: PUT
+  Status: 200
+  Duration: 27 ms
+  Request Body: {"code":"NAB-0007","productId":3,"quantity":7,"unitCost":110,"excpectedAtUtc":"2027-01-18T00:00:00"}
+
+[][2026-12-08 17:35:21 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:35:21 ERR] Unhandled exception. Path: /ProductSupplies/7, Method: PUT, TraceId: 00-ca66c8b6c72bbfacf35b726ad697a09f-4a85f3e3c609089c-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:35:24 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: PUT
+  Status: 200
+  Duration: 15 ms
+  Request Body: {"code":"NAB-0007","productId":3,"quantity":7,"unitCost":110,"excpectedAtUtc":"2027-01-18T00:00:00"}
+
+[][2026-12-08 17:35:24 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:35:24 ERR] Unhandled exception. Path: /ProductSupplies/7, Method: PUT, TraceId: 00-26e02e855179ba29b0dfb4b4ec98c0d1-cb9876bfbcf6c045-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:35:26 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: PUT
+  Status: 200
+  Duration: 15 ms
+  Request Body: {"code":"NAB-0007","productId":3,"quantity":7,"unitCost":110,"excpectedAtUtc":"2027-01-18T00:00:00"}
+
+[][2026-12-08 17:35:26 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:35:26 ERR] Unhandled exception. Path: /ProductSupplies/7, Method: PUT, TraceId: 00-5cbd3a69594dc5a53acab384e6993e6e-a3da8120650ffbad-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:36:37 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:36:37 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:36:38 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 38 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:36:38 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: GET
+  Status: 200
+  Duration: 41 ms
+  Response Body: {"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false}
+
+[][2026-12-08 17:36:50 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:36:50 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:36:50 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 22 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:36:50 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/7
+  Method: GET
+  Status: 200
+  Duration: 30 ms
+  Response Body: {"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false}
+
+[][2026-12-08 17:38:08 INF] HTTP Request/Response Log:
+  Path: /catalog/home
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:08 INF] HTTP Request/Response Log:
+  Path: /catalog/home
+  Method: GET
+  Status: 200
+  Duration: 92 ms
+  Response Body: {"categories":[{"id":4,"name":"Komponente"},{"id":2,"name":"Mobilni uređaji"},{"id":3,"name":"Periferija"},{"id":1,"name":"Računari"}],"newestProducts":[{"id":1,"name":"Tastatura","description":null,"price":20.00,"categoryId":1,"categoryName":"Računari"},{"id":2,"name":"Mis","description":null,"price":10.00,"categoryId":1,"categoryName":"Računari"},{"id":3,"name":"Monitor","description":null,"price":150.00,"categoryId":1,"categoryName":"Računari"},{"id":4,"name":"USB memorija","description":null,"price":12.50,"categoryId":1,"categoryName":"Računari"},{"id":5,"name":"Slusalice","description":null,"price":50.00,"categoryId":1,"categoryName":"Računari"},{"id":6,"name":"Web kamera","description":null,"price":40.00,"categoryId":1,"categoryName":"Računari"},{"id":7,"name":"USB kabl","description":null,"price":5.00,"categoryId":1,"categoryName":"Računari"},{"id":8,"name":"Adapter","description":null,"price":8.00,"categoryId":1,"categoryName":"Računari"}],"promotions":[{"id":1,"title":"Zimska rasprodaja - Do 50% popusta!","imageUrl":"https://images.unsplash.com/photo-1491002052546-bf38f186af56?w=800&h=300&fit=crop","targetUrl":"/products?category=zimska-oprema","sortOrder":1},{"id":2,"title":"Novi proizvodi - Pogledajte kolekciju","imageUrl":"https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=300&fit=crop","targetUrl":"/products?sort=newest","sortOrder":2},{"id":3,"title":"Besplatna dostava za narudžbe preko 50 BAM","imageUrl":"https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&h=300&fit=crop","targetUrl":null,"sortOrder":3},{"id":4,"title":"Akcija - Brendirana oprema -30%","imageUrl":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=300&fit=crop","targetUrl":"/products?brand=premium","sortOrder":4},{"id":5,"title":"Loyalty program - Sakupljajte bodove","imageUrl":"https://images.unsplash.com/photo-1556742393-d75f468bfcb0?w=800&h=300&fit=crop","targetUrl":"/loyalty","sortOrder":5}],"stats":{"totalCategories":4,"totalProducts":8}}
+
+[][2026-12-08 17:38:11 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:11 INF] HTTP Request/Response Log:
+  Path: /Products
+  Method: GET
+  Status: 200
+  Duration: 41 ms
+  Response Body: {"items":[{"id":8,"name":"Adapter","description":null,"price":8.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":2,"name":"Mis","description":null,"price":10.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":3,"name":"Monitor","description":null,"price":150.00,"stockQuantity":50,"categoryName":"Računari","isEnabled":true},{"id":5,"name":"Slusalice","description":null,"price":50.00,"stockQuantity":0,"categoryName":"Računari","isEnabled":true},{"id":1,"name":"Tastatura","description":null,"price":20.00,"stockQuantity":10,"categoryName":"Računari","isEnabled":true},{"id":7,"name":"USB kabl","description":null,"price":5.00,"stockQuantity":20,"categoryName":"Računari","isEnabled":true},{"id":4,"name":"USB memorija","description":null,"price":12.50,"stockQuantity":15,"categoryName":"Računari","isEnabled":true},{"id":6,"name":"Web kamera","description":null,"price":40.00,"stockQuantity":6,"categoryName":"Računari","isEnabled":true}],"pageSize":1000,"currentPage":1,"includedTotal":true,"totalItems":8,"totalPages":1}
+
+[][2026-12-08 17:38:14 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:14 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:14 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 31 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:38:14 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 36 ms
+  Response Body: {"items":[{"id":7,"code":"NAB-0007","productId":3,"productName":"Monitor","unitCost":110.00,"quantity":4,"supplyValue":440.00,"excpectedAtUtc":"2027-01-18T00:00:00","isReceived":false,"state":1},{"id":9,"code":"NAB-0009","productId":4,"productName":"USB memorija","unitCost":8.00,"quantity":40,"supplyValue":320.00,"excpectedAtUtc":"2026-12-18T00:00:00","isReceived":false,"state":1},{"id":1,"code":"NAB-0001","productId":1,"productName":"Tastatura","unitCost":14.00,"quantity":10,"supplyValue":140.00,"excpectedAtUtc":"2026-12-14T00:00:00","isReceived":false,"state":1},{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":13,"totalPages":3}
+
+[][2026-12-08 17:38:19 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:19 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies
+  Method: GET
+  Status: 200
+  Duration: 19 ms
+  Response Body: {"items":[{"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"supplyValue":116.00,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false,"state":2},{"id":5,"code":"NAB-0005","productId":2,"productName":"Mis","unitCost":6.50,"quantity":30,"supplyValue":195.00,"excpectedAtUtc":"2026-12-04T00:00:00","isReceived":false,"state":2},{"id":6,"code":"NAB-0006","productId":2,"productName":"Mis","unitCost":6.80,"quantity":25,"supplyValue":170.00,"excpectedAtUtc":"2026-12-03T00:00:00","isReceived":false,"state":2},{"id":13,"code":"NAB-0013","productId":7,"productName":"USB kabl","unitCost":2.60,"quantity":60,"supplyValue":156.00,"excpectedAtUtc":"2026-12-02T00:00:00","isReceived":false,"state":2},{"id":2,"code":"NAB-0002","productId":1,"productName":"Tastatura","unitCost":15.00,"quantity":5,"supplyValue":75.00,"excpectedAtUtc":"2026-11-29T00:00:00","isReceived":false,"state":2}],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":6,"totalPages":2}
+
+[][2026-12-08 17:38:20 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:20 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:20 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: GET
+  Status: 200
+  Duration: 21 ms
+  Response Body: {"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false}
+
+[][2026-12-08 17:38:20 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:38:27 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:38:27 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 14 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":9,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00"}
+
+[][2026-12-08 17:38:27 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:38:27 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-50a83b6ec642d82272b3b615a3a9e777-10ccac60cdc18db5-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:38:30 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 13 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":9,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00"}
+
+[][2026-12-08 17:38:30 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:38:30 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-3856eed01e38a5e84eafebb3f469c5d3-daad1c4198bb00cf-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:38:30 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 13 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":9,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00"}
+
+[][2026-12-08 17:38:30 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:38:30 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-3b4d1d6e2a7bb56ef6efe52e9749212b-c9ac0d720f47702c-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:40:33 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:40:33 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:40:33 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: GET
+  Status: 200
+  Duration: 62 ms
+  Response Body: {"id":3,"code":"NAB-0003","productId":1,"productName":"Tastatura","unitCost":14.50,"quantity":8,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false}
+
+[][2026-12-08 17:40:33 INF] HTTP Request/Response Log:
+  Path: /ExamProducts/lookup
+  Method: GET
+  Status: 200
+  Duration: 69 ms
+  Response Body: [{"id":8,"name":"Adapter","price":8.00,"stockQuantity":50},{"id":2,"name":"Mis","price":10.00,"stockQuantity":50},{"id":3,"name":"Monitor","price":150.00,"stockQuantity":50},{"id":5,"name":"Slusalice","price":50.00,"stockQuantity":0},{"id":1,"name":"Tastatura","price":20.00,"stockQuantity":10},{"id":7,"name":"USB kabl","price":5.00,"stockQuantity":20},{"id":4,"name":"USB memorija","price":12.50,"stockQuantity":15},{"id":6,"name":"Web kamera","price":40.00,"stockQuantity":6}]
+
+[][2026-12-08 17:40:36 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-08 17:40:36 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 13 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":8,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false}
+
+[][2026-12-08 17:40:36 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:40:36 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-a363236771f7030f91ee387d72f8b9a5-0e1f73200d8c4690-00, User: anonymous
+System.InvalidOperationException: JsonPropertyInfo 'id' defined in type 'Market.Application.Modules.Catalog.ProductSupplies.Commands.Update.UpdateProductSuppliesCommand' is marked required but does not specify a setter.
+   at System.Text.Json.ThrowHelper.ThrowInvalidOperationException_JsonPropertyRequiredAndNotDeserializable(JsonPropertyInfo jsonPropertyInfo)
+   at System.Text.Json.Serialization.Metadata.JsonPropertyInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.ConfigureProperties()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.Configure()
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+--- End of stack trace from previous location ---
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo.<EnsureConfigured>g__ConfigureSynchronized|172_0()
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoInternal(Type type, Boolean ensureConfigured, Nullable`1 ensureNotNull, Boolean resolveIfMutable, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializerOptions.GetTypeInfoForRootType(Type type, Boolean fallBackToNearestAncestorType)
+   at System.Text.Json.JsonSerializer.GetTypeInfo(JsonSerializerOptions options, Type inputType)
+   at System.Text.Json.JsonSerializer.DeserializeAsync(Stream utf8Json, Type returnType, JsonSerializerOptions options, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter.ReadRequestBodyAsync(InputFormatterContext context, Encoding encoding)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder.BindModelAsync(ModelBindingContext bindingContext)
+   at Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder.BindModelAsync(ActionContext actionContext, IModelBinder modelBinder, IValueProvider valueProvider, ParameterDescriptor parameter, ModelMetadata metadata, Object value, Object container)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerBinderDelegateProvider.<>c__DisplayClass0_0.<<CreateBinderDelegate>g__Bind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:42:04 INF] Market API started successfully.
+[][2026-12-08 17:42:04 INF] Now listening on: http://localhost:7001
+[][2026-12-08 17:42:04 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-08 17:42:04 INF] Hosting environment: Development
+[][2026-12-08 17:42:04 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API
+[][2026-12-08 17:42:09 WRN] Failed to determine the https port for redirect.
+[][2026-12-08 17:42:09 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 8 ms
+
+[][2026-12-08 17:42:09 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 256 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":8,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false}
+
+[][2026-12-08 17:42:09 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- excpectedAtUtc: Date cannot be in the past Severity: Error
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at Market.API.Controllers.ProductSuppliesController.Update(Int32 id, UpdateProductSuppliesCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\ProductSuppliesController.cs:line 33
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:42:09 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-adbb9181b7fec22d7c0c8ecc6d8a83da-c004c24b7aaff717-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- excpectedAtUtc: Date cannot be in the past Severity: Error
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at Market.API.Controllers.ProductSuppliesController.Update(Int32 id, UpdateProductSuppliesCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\ProductSuppliesController.cs:line 33
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:42:41 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: OPTIONS
+  Status: 204
+  Duration: 3 ms
+
+[][2026-12-08 17:42:41 INF] HTTP Request/Response Log:
+  Path: /ProductSupplies/3
+  Method: PUT
+  Status: 200
+  Duration: 65 ms
+  Request Body: {"code":"NAB-0003","productId":1,"quantity":8,"unitCost":14.5,"excpectedAtUtc":"2026-12-07T00:00:00","isReceived":false}
+
+[][2026-12-08 17:42:41 ERR] An unhandled exception has occurred while executing the request.
+FluentValidation.ValidationException: Validation failed: 
+ -- excpectedAtUtc: Date cannot be in the past Severity: Error
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at Market.API.Controllers.ProductSuppliesController.Update(Int32 id, UpdateProductSuppliesCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\ProductSuppliesController.cs:line 33
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-12-08 17:42:41 ERR] Unhandled exception. Path: /ProductSupplies/3, Method: PUT, TraceId: 00-9dd56a082a88d248c7e895638c956fd1-1233d79589723790-00, User: anonymous
+FluentValidation.ValidationException: Validation failed: 
+ -- excpectedAtUtc: Date cannot be in the past Severity: Error
+   at Market.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.Application\Common\Behaviors\ValidationBehavior.cs:line 17
+   at Market.API.Controllers.ProductSuppliesController.Update(Int32 id, UpdateProductSuppliesCommand command, CancellationToken ct) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Controllers\ProductSuppliesController.cs:line 33
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Market.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Ammar\Desktop\RS1 vjezba\19.10.2026\rs1_backend-2025-26\Market.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

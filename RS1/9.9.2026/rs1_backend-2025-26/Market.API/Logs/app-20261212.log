@@ -1,0 +1,72 @@
+[][2026-12-12 13:25:00 INF] Market API started successfully.
+[][2026-12-12 13:25:01 INF] Now listening on: http://localhost:7001
+[][2026-12-12 13:25:01 INF] Application started. Press Ctrl+C to shut down.
+[][2026-12-12 13:25:01 INF] Hosting environment: Development
+[][2026-12-12 13:25:01 INF] Content root path: C:\Users\Ammar\Desktop\RS1 vjezba\9.9.2026\rs1_backend-2025-26\Market.API
+[][2026-12-12 14:17:45 WRN] Failed to determine the https port for redirect.
+[][2026-12-12 14:17:45 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: OPTIONS
+  Status: 204
+  Duration: 22 ms
+
+[][2026-12-12 14:17:45 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: GET
+  Status: 401
+  Duration: 254 ms
+
+[][2026-12-12 14:17:45 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: OPTIONS
+  Status: 204
+  Duration: 1 ms
+
+[][2026-12-12 14:17:48 WRN] [SLOW REQUEST] /api/Auth/refresh took 2983 ms
+[][2026-12-12 14:17:48 INF] HTTP Request/Response Log:
+  Path: /api/Auth/refresh
+  Method: POST
+  Status: 200
+  Duration: 2983 ms
+  Request Body: {"refreshToken":"6urMvyQ_ywWyYYLNUbtW1RPmzl72-yI85fqI7Ij7DRnVMw2WcaWav5JOft3Oh0tef-h0ushFOrRpDBQps06lDg","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbWFya2V0LmxvY2FsIiwiaXNfYWRtaW4iOiJ0cnVlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJmYWxzZSIsInZlciI6IjAiLCJpYXQiOjE3OTcwODE0NjcsImp0aSI6IjE5OWE1OGE1N2JjYTRiYzRhYmVhY2E4MjYzMWY2ZTMwIiwiYXVkIjpbIk1hcmtldC5TcGEiLCJNYXJrZXQuU3BhIl0sImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluIiwibmJmIjoxNzk3MDgxNDY3LCJleHAiOjE3OTcwODIzNjcsImlzcyI6Ik1hcmtldC5BcGkifQ.Jy4mYyi83phfJ3NIOvqWG7DbqBOg5C4_W_vnUFNGNJY","refreshToken":"WAGGrBoAgI8ko7FRqT0Opq0e2ZYF6kUcjVp3zQPgqN3ljY-NiVb55A-SfplNRFJAkLoJAdEPD5KKXmN7sUiQRw","accessTokenExpiresAtUtc":"2026-12-12T13:32:47.8916676Z","refreshTokenExpiresAtUtc":"2026-12-26T13:17:47.8916676Z"}
+
+[][2026-12-12 14:17:48 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: GET
+  Status: 200
+  Duration: 310 ms
+  Response Body: {"items":[],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":0,"totalPages":0}
+
+[][2026-12-12 14:18:04 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-12 14:18:04 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: GET
+  Status: 200
+  Duration: 57 ms
+  Response Body: {"items":[],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":0,"totalPages":0}
+
+[][2026-12-12 14:18:43 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: GET
+  Status: 401
+  Duration: 6 ms
+
+[][2026-12-12 14:19:15 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-12-12 14:19:15 INF] HTTP Request/Response Log:
+  Path: /Proformas
+  Method: GET
+  Status: 200
+  Duration: 69 ms
+  Response Body: {"items":[],"pageSize":5,"currentPage":1,"includedTotal":true,"totalItems":0,"totalPages":0}
+
